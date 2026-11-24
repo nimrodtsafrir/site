@@ -8,4 +8,15 @@ let clicks = 0;
 button.addEventListener("click", function () {
   clicks = clicks + 1;
   counter.textContent = "לחצו " + clicks + " פעמים";
+  if (clicks > 5) {
+    counter.style.color = "crimson";
+  }
+});
+
+const resetButton = document.querySelector("#reset-btn");
+
+resetButton.addEventListener("click", function () {
+  clicks = 0;
+  counter.textContent = "עדיין לא לחצו";
+  counter.style.color = "";
 });
